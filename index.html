@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full bg-[#0b1020]">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orion Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.08), transparent 45%),
+                  radial-gradient(circle at 80% 0%, rgba(166, 178, 205, 0.12), transparent 55%),
+                  #0b1020;
+    }
+    .starfield::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.15) 1px, transparent 1px);
+      background-size: 120px 120px;
+      opacity: 0.35;
+      pointer-events: none;
+    }
+    .glass-card {
+      background: linear-gradient(120deg, rgba(29, 41, 81, 0.65), rgba(19, 27, 55, 0.7));
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(56, 189, 248, 0.18);
+    }
+    .plan-card {
+      background: rgba(20, 28, 56, 0.65);
+      border: 1px solid rgba(166, 178, 205, 0.18);
+    }
+  </style>
+</head>
+<body class="min-h-full text-[#e5e7f0]">
+  <div class="relative overflow-hidden">
+    <!-- Starfield overlay -->
+    <div class="starfield pointer-events-none absolute inset-0"></div>
+
+    <!-- Page Container -->
+    <div class="relative z-10 flex min-h-screen flex-col">
+      <!-- Header -->
+      <header class="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-8 lg:px-10">
+        <div class="text-lg font-semibold tracking-wide text-[#38bdf8]">Orion Intelligence</div>
+        <nav class="hidden items-center space-x-10 text-sm font-medium text-[#a6b2cd] md:flex">
+          <span class="cursor-pointer transition-colors duration-200 hover:text-[#e5e7f0]">Products</span>
+          <span class="cursor-pointer transition-colors duration-200 hover:text-[#e5e7f0]">Pricing</span>
+          <span class="cursor-pointer transition-colors duration-200 hover:text-[#e5e7f0]">About</span>
+          <span class="cursor-pointer transition-colors duration-200 hover:text-[#e5e7f0]">Contact</span>
+        </nav>
+        <button class="rounded-full border border-[#38bdf8] px-4 py-2 text-sm font-medium text-[#38bdf8] transition-all duration-200 hover:bg-[#38bdf8]/10">Login</button>
+      </header>
+
+      <!-- Hero Section -->
+      <section class="mx-auto flex w-full max-w-5xl flex-1 flex-col items-center justify-center px-6 pb-20 pt-12 text-center lg:px-10">
+        <div class="mx-auto mb-6 inline-flex items-center space-x-2 rounded-full border border-[#38bdf8]/30 bg-[#10162b]/60 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#a6b2cd]">
+          <span>Future-ready SaaS &amp; AI solutions</span>
+        </div>
+        <h1 class="max-w-3xl text-4xl font-semibold leading-tight text-white sm:text-5xl lg:text-6xl">
+          Smart Software. Real Results.
+        </h1>
+        <p class="mt-6 max-w-2xl text-lg text-[#a6b2cd] sm:text-xl">
+          We build powerful AI-driven tools that help professionals work faster, smarter, and more securely.
+        </p>
+        <div class="mt-10 flex flex-col items-center gap-4 sm:flex-row">
+          <button class="w-full rounded-full bg-[#38bdf8] px-8 py-3 text-sm font-semibold text-[#0b1020] shadow-lg shadow-[#38bdf8]/40 transition-transform duration-200 hover:-translate-y-0.5 hover:shadow-[#38bdf8]/60 sm:w-auto">
+            Explore Products
+          </button>
+          <button class="w-full rounded-full border border-[#38bdf8] px-8 py-3 text-sm font-semibold text-[#38bdf8] transition-transform duration-200 hover:-translate-y-0.5 hover:bg-[#38bdf8]/10 sm:w-auto">
+            Learn More
+          </button>
+        </div>
+      </section>
+
+      <!-- Products Section -->
+      <section class="mx-auto w-full max-w-6xl px-6 py-12 lg:px-10">
+        <div class="mb-10 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <h2 class="text-3xl font-semibold text-white sm:text-4xl">Products engineered for the pace of change</h2>
+          <p class="max-w-xl text-sm text-[#a6b2cd]">
+            Our suite of platforms brings intelligence into everyday workflows, empowering teams to deliver exceptional outcomes.
+          </p>
+        </div>
+        <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <article class="glass-card group relative flex flex-col rounded-2xl p-8 transition-transform duration-200 hover:-translate-y-1 hover:border-[#38bdf8]/40">
+            <div class="mb-4 text-sm font-medium uppercase tracking-[0.18em] text-[#38bdf8]">CaseMaster</div>
+            <h3 class="text-xl font-semibold text-white">Legal practice management + AI drafting.</h3>
+            <p class="mt-4 flex-1 text-sm text-[#a6b2cd]">
+              Automate case prep, streamline documentation, and draft with confidence using AI-assisted insights.
+            </p>
+            <button class="mt-8 inline-flex items-center text-sm font-semibold text-[#38bdf8] transition-colors duration-200 hover:text-white">
+              View Details
+              <span class="ml-2 transition-transform duration-200 group-hover:translate-x-1">→</span>
+            </button>
+          </article>
+          <article class="glass-card group relative flex flex-col rounded-2xl p-8 transition-transform duration-200 hover:-translate-y-1 hover:border-[#38bdf8]/40">
+            <div class="mb-4 text-sm font-medium uppercase tracking-[0.18em] text-[#38bdf8]">ManaViki</div>
+            <h3 class="text-xl font-semibold text-white">Smart supplier price comparison &amp; ordering.</h3>
+            <p class="mt-4 flex-1 text-sm text-[#a6b2cd]">
+              Gain real-time market clarity, negotiate better deals, and automate procurement decisions with confidence.
+            </p>
+            <button class="mt-8 inline-flex items-center text-sm font-semibold text-[#38bdf8] transition-colors duration-200 hover:text-white">
+              View Details
+              <span class="ml-2 transition-transform duration-200 group-hover:translate-x-1">→</span>
+            </button>
+          </article>
+          <article class="glass-card group relative flex flex-col rounded-2xl p-8 transition-transform duration-200 hover:-translate-y-1 hover:border-[#38bdf8]/40">
+            <div class="mb-4 text-sm font-medium uppercase tracking-[0.18em] text-[#38bdf8]">True Horizon</div>
+            <h3 class="text-xl font-semibold text-white">Performance analytics and coaching tools for runners.</h3>
+            <p class="mt-4 flex-1 text-sm text-[#a6b2cd]">
+              Translate data into action with adaptive training plans and precise insights tailored to every stride.
+            </p>
+            <button class="mt-8 inline-flex items-center text-sm font-semibold text-[#38bdf8] transition-colors duration-200 hover:text-white">
+              View Details
+              <span class="ml-2 transition-transform duration-200 group-hover:translate-x-1">→</span>
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <!-- Pricing Preview Section -->
+      <section class="mx-auto w-full max-w-6xl px-6 pb-16 lg:px-10">
+        <div class="rounded-3xl border border-[#38bdf8]/20 bg-[#0e142b]/80 p-10 backdrop-blur-xl">
+          <div class="mb-10 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+            <h2 class="text-3xl font-semibold text-white sm:text-4xl">Flexible Plans for Every Team</h2>
+            <p class="max-w-lg text-sm text-[#a6b2cd]">
+              Choose the mix of features and services that matches your team's ambitions. Scale confidently without friction.
+            </p>
+          </div>
+          <div class="grid gap-6 md:grid-cols-3">
+            <div class="plan-card flex flex-col rounded-2xl p-8 transition-transform duration-200 hover:-translate-y-1 hover:border-[#38bdf8]/30">
+              <div class="text-sm font-semibold uppercase tracking-[0.2em] text-[#a6b2cd]">Basic</div>
+              <p class="mt-4 text-sm text-[#e5e7f0]">Core AI workflows for emerging teams taking the next leap.</p>
+            </div>
+            <div class="plan-card flex flex-col rounded-2xl p-8 transition-transform duration-200 hover:-translate-y-1 hover:border-[#38bdf8]/30">
+              <div class="text-sm font-semibold uppercase tracking-[0.2em] text-[#38bdf8]">Plus</div>
+              <p class="mt-4 text-sm text-[#e5e7f0]">Expanded automations, deeper analytics, and collaboration layers.</p>
+            </div>
+            <div class="plan-card flex flex-col rounded-2xl p-8 transition-transform duration-200 hover:-translate-y-1 hover:border-[#38bdf8]/30">
+              <div class="text-sm font-semibold uppercase tracking-[0.2em] text-[#a6b2cd]">Premium</div>
+              <p class="mt-4 text-sm text-[#e5e7f0]">Full-stack intelligence, enterprise support, and custom AI models.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="border-t border-[#1f2a4a] bg-[#0a0f1e]/80 py-8">
+        <div class="mx-auto flex w-full max-w-6xl flex-col items-center justify-between gap-6 px-6 text-sm text-[#6f7a99] sm:flex-row lg:px-10">
+          <div class="font-semibold text-[#a6b2cd]">Orion Intelligence</div>
+          <div class="flex items-center space-x-6">
+            <span class="cursor-pointer transition-colors duration-200 hover:text-[#e5e7f0]">Terms</span>
+            <span class="cursor-pointer transition-colors duration-200 hover:text-[#e5e7f0]">Privacy</span>
+            <span class="cursor-pointer transition-colors duration-200 hover:text-[#e5e7f0]">Contact</span>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
